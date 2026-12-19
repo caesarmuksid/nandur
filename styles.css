@@ -1,0 +1,350 @@
+:root {
+  --bg: #edefe3;
+  --card: #f7f8f0;
+  --ink: #1c2a1e;
+  --mute: #5d6b5c;
+  --line: #c9cfba;
+  --leaf: #2d6a3a;
+  --soil: #6b4a2f;
+  --cue: #fff0b8;
+  --cueink: #5a4300;
+  --warn: #f6dcd3;
+  --warnink: #8a2d17;
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #141b15;
+    --card: #1c261e;
+    --ink: #e6ebdc;
+    --mute: #9aa898;
+    --line: #33422f;
+    --leaf: #7cc78a;
+    --soil: #c4986c;
+    --cue: #3b3212;
+    --cueink: #f1d77a;
+    --warn: #3d1f17;
+    --warnink: #f0a58f;
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #141b15;
+  --card: #1c261e;
+  --ink: #e6ebdc;
+  --mute: #9aa898;
+  --line: #33422f;
+  --leaf: #7cc78a;
+  --soil: #c4986c;
+  --cue: #3b3212;
+  --cueink: #f1d77a;
+  --warn: #3d1f17;
+  --warnink: #f0a58f;
+}
+
+html {
+  scroll-padding-top: env(safe-area-inset-top, 0px);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font:
+    18px/1.6 Newsreader,
+    Georgia,
+    serif;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 20px 18px 80px;
+}
+
+h1,
+h2,
+h3,
+.sans {
+  font-family: "Bricolage Grotesque", system-ui, sans-serif;
+}
+
+.draft {
+  display: none;
+  background: var(--cue);
+  color: var(--cueink);
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 15px;
+  margin-bottom: 24px;
+}
+
+header a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.brand {
+  font:
+    800 34px "Bricolage Grotesque",
+    sans-serif;
+  letter-spacing: -0.02em;
+  color: var(--leaf);
+}
+
+.tag {
+  color: var(--mute);
+  margin: 0 0 22px;
+}
+
+.search {
+  display: flex;
+  gap: 8px;
+}
+
+input,
+button {
+  font: inherit;
+}
+
+input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 2px solid var(--line);
+  border-radius: 10px;
+  background: var(--card);
+  color: var(--ink);
+}
+
+input:focus,
+button:focus-visible,
+summary:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--leaf);
+  outline-offset: 2px;
+}
+
+.go {
+  padding: 0 20px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--leaf);
+  color: var(--bg);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 18px 0;
+}
+
+.chips a {
+  padding: 7px 14px;
+  border: 1.5px solid var(--line);
+  border-radius: 99px;
+  text-decoration: none;
+  color: var(--ink);
+  background: var(--card);
+}
+
+.chips a:hover {
+  border-color: var(--leaf);
+}
+
+.msg {
+  color: var(--mute);
+}
+
+h2 {
+  font-size: 30px;
+  line-height: 1.15;
+  margin: 8px 0 4px;
+  letter-spacing: -0.01em;
+}
+
+.alias {
+  color: var(--mute);
+  margin: 0 0 18px;
+  font-style: italic;
+}
+
+.glance {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.glance div {
+  background: var(--card);
+  padding: 10px 14px;
+}
+
+.glance b {
+  display: block;
+  font:
+    500 13px "Bricolage Grotesque",
+    sans-serif;
+  color: var(--mute);
+}
+
+.plot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 26px 0 14px;
+}
+
+.plot label {
+  flex: 1;
+  min-width: 150px;
+  font:
+    500 14px "Bricolage Grotesque",
+    sans-serif;
+  color: var(--mute);
+}
+
+.plot input {
+  margin-top: 4px;
+  padding: 10px 12px;
+}
+
+h3 {
+  font-size: 21px;
+  margin: 30px 0 10px;
+}
+
+ul.bahan {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.bahan li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px dashed var(--line);
+}
+
+.bahan b {
+  font-family: "Bricolage Grotesque", sans-serif;
+  white-space: nowrap;
+}
+
+.alur {
+  position: relative;
+  margin-left: 8px;
+  padding-left: 26px;
+  border-left: 3px solid var(--soil);
+}
+
+.tahap {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.tahap::before {
+  content: "";
+  position: absolute;
+  left: -36px;
+  top: 7px;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: var(--bg);
+  border: 3px solid var(--leaf);
+}
+
+.tahap h4 {
+  margin: 0;
+  font:
+    700 20px "Bricolage Grotesque",
+    sans-serif;
+}
+
+.tgl {
+  color: var(--soil);
+  font:
+    500 14px "Bricolage Grotesque",
+    sans-serif;
+  margin-bottom: 8px;
+}
+
+.langkah {
+  margin: 10px 0 16px;
+}
+
+.langkah p {
+  margin: 0;
+  font-weight: 600;
+}
+
+.cue,
+.err {
+  margin: 6px 0 0;
+  padding: 7px 11px;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.cue {
+  background: var(--cue);
+  color: var(--cueink);
+}
+
+.err {
+  background: var(--warn);
+  color: var(--warnink);
+}
+
+details {
+  border-top: 1px solid var(--line);
+  padding: 12px 0;
+}
+
+summary {
+  cursor: pointer;
+  font:
+    700 19px "Bricolage Grotesque",
+    sans-serif;
+}
+
+.masalah {
+  padding: 10px 0;
+  border-bottom: 1px dashed var(--line);
+}
+
+.masalah b {
+  font-family: "Bricolage Grotesque", sans-serif;
+}
+
+.back {
+  display: inline-block;
+  margin: 0 0 14px;
+  color: var(--leaf);
+}
+
+.lnk {
+  color: var(--leaf);
+}
+
+#kl {
+  margin-top: 12px;
+}

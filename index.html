@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8" />
+  <title>Nandur – Resep tani untuk yang mau mulai lagi</title>
+  <meta name="claude:search"
+    content="Nandur adalah panduan menanam langkah demi langkah dalam bahasa Indonesia. Cari tanaman seperti cabe, bawang merah, atau lada, masukkan luas lahan dan tanggal tanam, lalu lihat kebutuhan bibit, pupuk, dan jadwal bertanggal. Tampilan seperti buku resep dengan garis waktu bedengan. Mirip buku panduan bertani atau resep masak untuk kebun." />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Newsreader:ital,wght@0,400;0,600;1,400&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <main>
+    <div class="draft">
+      Draf prototipe. Angka diambil dari pengetahuan umum, belum diverifikasi.
+      Cocokkan dengan penyuluh (BPP) dan pengalaman kebun setempat sebelum
+      dipakai.
+    </div>
+    <header>
+      <a href="#" class="brand">Nandur</a>
+      <p class="tag">Resep tani untuk yang mau mulai lagi.</p>
+    </header>
+    <form class="search" id="f">
+      <input id="q" placeholder="Mau menanam apa? Contoh: cabai, bawang merah" aria-label="Cari tanaman"
+        autocomplete="off" /><button class="go">Cari</button>
+    </form>
+    <div id="app"></div>
+  </main>
+  <script src="./data.js"></script>
+</body>
+
+</html>
